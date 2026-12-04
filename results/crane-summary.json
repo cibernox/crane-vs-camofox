@@ -1,0 +1,23 @@
+{
+  "engine": "crane",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 214.3,
+  "ok": 34,
+  "failed": 66,
+  "fail_reasons": {
+    "net::ERR_SSL_PROTOCOL_ERROR": 2,
+    "timeout": 1,
+    "hard-deadline": 24,
+    "CDP Page.navigate timed out": 1,
+    "CDP Target.createTarget timed out": 38
+  },
+  "per_page_ms": {
+    "avg": 13033,
+    "median": 11518,
+    "p95": 33613,
+    "max": 33853
+  },
+  "pages_per_min": 28
+}

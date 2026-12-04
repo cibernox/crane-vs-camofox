@@ -1,0 +1,100 @@
+{"url":"https://docs.astro.build/en/getting-started/","ok":true,"ms":5007,"title":"Getting started | Docs","finalUrl":"https://docs.astro.build/en/getting-started/","n":1}
+{"url":"https://nuxt.com/docs/getting-started/introduction","ok":true,"ms":5007,"title":"Introduction · Get Started with Nuxt v4","finalUrl":"https://nuxt.com/docs/4.x/getting-started/introduction","n":2}
+{"url":"https://svelte.dev/docs/svelte/overview","ok":true,"ms":5008,"title":"Overview • Svelte Docs","finalUrl":"https://svelte.dev/docs/svelte/overview","n":3}
+{"url":"https://nextjs.org/docs/app","ok":true,"ms":5008,"title":"App Router","finalUrl":"https://nextjs.org/docs/app","n":4}
+{"url":"https://vite.dev/guide/","ok":true,"ms":5473,"title":"Getting Started | Vite","finalUrl":"https://vite.dev/guide/","n":5}
+{"url":"https://tailwindcss.com/docs/installation","ok":true,"ms":6221,"title":"Installing Tailwind CSS with Vite - Tailwind CSS","finalUrl":"https://tailwindcss.com/docs/installation/using-vite","n":6}
+{"url":"https://www.mapbox.com/","ok":false,"ms":1338,"err":"net::ERR_SSL_PROTOCOL_ERROR","n":7}
+{"url":"https://react.dev/learn/state-a-components-memory","ok":true,"ms":6709,"title":"State: A Component's Memory – React","finalUrl":"https://react.dev/learn/state-a-components-memory","n":8}
+{"url":"https://alpinejs.dev/start-here","ok":true,"ms":6725,"title":"Start Here — Alpine.js","finalUrl":"https://alpinejs.dev/start-here","n":9}
+{"url":"https://htmx.org/","ok":true,"ms":6992,"title":"</> htmx - high power tools for html","finalUrl":"https://htmx.org/","n":10}
+{"url":"https://d3js.org/getting-started","ok":true,"ms":3347,"title":"Getting started | D3 by Observable","finalUrl":"https://d3js.org/getting-started","n":11}
+{"url":"https://threejs.org/manual/","ok":true,"ms":4862,"title":"three.js manual","finalUrl":"https://threejs.org/manual/","n":12}
+{"url":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","ok":true,"ms":7866,"title":"Fetch API - Web APIs | MDN","finalUrl":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","n":13}
+{"url":"https://www.highcharts.com/","ok":true,"ms":10446,"title":"","finalUrl":"about:blank","n":14}
+{"url":"https://vuejs.org/guide/introduction.html","ok":true,"ms":17775,"title":"Introduction | Vue.js","finalUrl":"https://vuejs.org/guide/introduction.html","n":15}
+{"url":"https://pypi.org/project/fastapi/","ok":true,"ms":11518,"title":"fastapi · PyPI","finalUrl":"https://pypi.org/project/fastapi/","n":16}
+{"url":"https://pkg.go.dev/encoding/json","ok":true,"ms":11976,"title":"json package - encoding/json - Go Packages","finalUrl":"https://pkg.go.dev/encoding/json","n":17}
+{"url":"https://fabricjs.com/","ok":true,"ms":12909,"title":"Fabric.js Javascript Library","finalUrl":"https://www.fabricjs.com/","n":18}
+{"url":"https://www.npmjs.com/package/zod","ok":true,"ms":12407,"title":"zod - npm","finalUrl":"https://www.npmjs.com/package/zod","n":19}
+{"url":"https://plotly.com/javascript/","ok":true,"ms":16054,"title":"Star plotly/plotly.js on GitHub","finalUrl":"https://ghbtns.com/github-btn.html?user=plotly&repo=plotly.js&type=star&count=true&size=large","n":20}
+{"url":"https://hub.docker.com/_/postgres","ok":true,"ms":13963,"title":"postgres - Official Image | Docker Hub","finalUrl":"https://hub.docker.com/_/postgres","n":21}
+{"url":"https://docs.deno.com/runtime/","ok":true,"ms":7662,"title":"Get started with Deno | Deno Docs","finalUrl":"https://docs.deno.com/runtime/","n":22}
+{"url":"https://github.com/sveltejs/svelte","ok":true,"ms":6897,"title":"GitHub - sveltejs/svelte: web development for the rest of us · GitHub","finalUrl":"https://github.com/sveltejs/svelte","n":23}
+{"url":"https://bun.sh/","ok":true,"ms":7791,"title":"Bun — A fast all-in-one JavaScript runtime","finalUrl":"https://bun.sh/","n":24}
+{"url":"https://news.ycombinator.com/","ok":true,"ms":8461,"title":"Hacker News","finalUrl":"https://news.ycombinator.com/","n":25}
+{"url":"https://go.dev/doc/effective_go","ok":true,"ms":22448,"title":"Effective Go - The Go Programming Language","finalUrl":"https://go.dev/doc/effective_go","n":26}
+{"url":"https://doc.rust-lang.org/book/","ok":true,"ms":18108,"title":"The Rust Programming Language - The Rust Programming Language","finalUrl":"https://doc.rust-lang.org/book/","n":27}
+{"url":"https://lobste.rs/","ok":true,"ms":14758,"title":"Lobsters","finalUrl":"https://lobste.rs/","n":28}
+{"url":"https://docs.python.org/3/library/asyncio.html","ok":true,"ms":21152,"title":"asyncio — Asynchronous I/O — Python 3.15.2 documentation","finalUrl":"https://docs.python.org/3/library/asyncio.html","n":29}
+{"url":"https://stackoverflow.com/questions","ok":true,"ms":13875,"title":"Just a moment...","finalUrl":"https://stackoverflow.com/questions","n":30}
+{"url":"https://gitlab.com/gitlab-org/gitlab","ok":true,"ms":22404,"title":"GitLab.org / GitLab · GitLab","finalUrl":"https://gitlab.com/gitlab-org/gitlab","n":31}
+{"url":"https://dev.to/t/webdev","ok":false,"ms":31135,"err":"timeout","n":32}
+{"url":"https://arstechnica.com/","ok":false,"ms":34000,"err":"hard-deadline","n":33}
+{"url":"https://www.theverge.com/","ok":false,"ms":34000,"err":"hard-deadline","n":34}
+{"url":"https://venturebeat.com/","ok":true,"ms":24630,"title":"Vercel Security Checkpoint","finalUrl":"https://venturebeat.com/","n":35}
+{"url":"https://www.wired.com/","ok":true,"ms":32184,"title":"","finalUrl":"about:blank","n":36}
+{"url":"https://www.nbcnews.com/","ok":false,"ms":4729,"err":"net::ERR_SSL_PROTOCOL_ERROR","n":37}
+{"url":"https://www.engadget.com/","ok":false,"ms":34000,"err":"hard-deadline","n":38}
+{"url":"https://techcrunch.com/","ok":false,"ms":34000,"err":"hard-deadline","n":39}
+{"url":"https://www.zdnet.com/","ok":false,"ms":34000,"err":"hard-deadline","n":40}
+{"url":"https://www.bbc.com/news","ok":true,"ms":33853,"title":"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world","finalUrl":"https://www.bbc.com/news","n":41}
+{"url":"https://www.theguardian.com/international","ok":false,"ms":34000,"err":"hard-deadline","n":42}
+{"url":"https://www.nytimes.com/","ok":false,"ms":34000,"err":"hard-deadline","n":43}
+{"url":"https://apnews.com/","ok":false,"ms":34000,"err":"hard-deadline","n":44}
+{"url":"https://www.npr.org/","ok":false,"ms":34000,"err":"hard-deadline","n":45}
+{"url":"https://www.aljazeera.com/","ok":false,"ms":34000,"err":"hard-deadline","n":46}
+{"url":"https://www.dw.com/en","ok":false,"ms":34000,"err":"hard-deadline","n":47}
+{"url":"https://www.france24.com/en/","ok":false,"ms":34000,"err":"hard-deadline","n":48}
+{"url":"https://www.forbes.com/","ok":false,"ms":34000,"err":"hard-deadline","n":49}
+{"url":"https://www.politico.com/","ok":false,"ms":34000,"err":"hard-deadline","n":50}
+{"url":"https://www.theatlantic.com/","ok":false,"ms":34000,"err":"hard-deadline","n":51}
+{"url":"https://www.newyorker.com/","ok":false,"ms":34000,"err":"hard-deadline","n":52}
+{"url":"https://time.com/","ok":false,"ms":34000,"err":"hard-deadline","n":53}
+{"url":"https://www.usatoday.com/","ok":false,"ms":34000,"err":"hard-deadline","n":54}
+{"url":"https://www.cnn.com/","ok":false,"ms":34000,"err":"hard-deadline","n":55}
+{"url":"https://www.cnbc.com/","ok":false,"ms":34000,"err":"hard-deadline","n":56}
+{"url":"https://letterboxd.com/","ok":false,"ms":21138,"err":"CDP Page.navigate timed out","n":57}
+{"url":"https://finance.yahoo.com/","ok":false,"ms":34000,"err":"hard-deadline","n":58}
+{"url":"https://www.coindesk.com/","ok":true,"ms":33613,"title":"","finalUrl":"https://www.coindesk.com/","n":59}
+{"url":"https://coinmarketcap.com/","ok":false,"ms":34000,"err":"hard-deadline","n":60}
+{"url":"https://genius.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":61}
+{"url":"https://www.imdb.com/title/tt0133093/","ok":false,"ms":34000,"err":"hard-deadline","n":62}
+{"url":"https://www.rottentomatoes.com/","ok":false,"ms":34000,"err":"hard-deadline","n":63}
+{"url":"https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":64}
+{"url":"https://soundcloud.com/discover","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":65}
+{"url":"https://bandcamp.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":66}
+{"url":"https://store.steampowered.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":67}
+{"url":"https://www.epicgames.com/store/en-US/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":68}
+{"url":"https://www.gog.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":69}
+{"url":"https://itch.io/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":70}
+{"url":"https://www.ebay.com/sch/i.html?_nkw=garden+tools","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":71}
+{"url":"https://www.who.int/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":72}
+{"url":"https://old.reddit.com/r/gardening/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":73}
+{"url":"https://www.goodreads.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":74}
+{"url":"https://unsplash.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":75}
+{"url":"https://www.pexels.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":76}
+{"url":"https://pixabay.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":77}
+{"url":"https://caniuse.com/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":78}
+{"url":"https://fonts.google.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":79}
+{"url":"https://codepen.io/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":80}
+{"url":"https://codesandbox.io/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":81}
+{"url":"https://vercel.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":82}
+{"url":"https://www.netlify.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":83}
+{"url":"https://www.cloudflare.com/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":84}
+{"url":"https://fly.io/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":85}
+{"url":"https://render.com/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":86}
+{"url":"https://supabase.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":87}
+{"url":"https://planetscale.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":88}
+{"url":"https://neon.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":89}
+{"url":"https://www.mongodb.com/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":90}
+{"url":"https://redis.io/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":91}
+{"url":"https://www.elastic.co/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":92}
+{"url":"https://www.datadoghq.com/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":93}
+{"url":"https://sentry.io/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":94}
+{"url":"https://posthog.com/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":95}
+{"url":"https://ghost.org/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":96}
+{"url":"https://medium.com/tag/artificial-intelligence","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":97}
+{"url":"https://www.substack.com/","ok":false,"ms":20002,"err":"CDP Target.createTarget timed out","n":98}
+{"url":"https://www.producthunt.com/","ok":false,"ms":20000,"err":"CDP Target.createTarget timed out","n":99}
+{"url":"https://www.nasa.gov/","ok":false,"ms":20001,"err":"CDP Target.createTarget timed out","n":100}

@@ -1,0 +1,21 @@
+{
+  "engine": "camofox",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 149.8,
+  "ok": 64,
+  "failed": 36,
+  "fail_reasons": {
+    "HTTP 503: {\"error\":\"Browser session expired. Retry to get a ": 7,
+    "The operation was aborted due to timeout": 27,
+    "HTTP 500: {\"error\":\"tab create timed out after 30000ms\",\"ret": 2
+  },
+  "per_page_ms": {
+    "avg": 7922,
+    "median": 7153,
+    "p95": 13289,
+    "max": 21304
+  },
+  "pages_per_min": 40.1
+}

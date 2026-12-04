@@ -1,0 +1,70 @@
+== pre-clean ==
+== [1/2] CRANE ==
+[crane] 10/100 done, 7s elapsed
+[crane] 20/100 done, 21s elapsed
+[crane] 30/100 done, 39s elapsed
+[crane] 40/100 done, 71s elapsed
+[crane] 50/100 done, 105s elapsed
+[crane] 60/100 done, 134s elapsed
+[crane] 70/100 done, 154s elapsed
+[crane] 80/100 done, 174s elapsed
+[crane] 90/100 done, 194s elapsed
+[crane] 100/100 done, 214s elapsed
+{
+  "engine": "crane",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 214.3,
+  "ok": 34,
+  "failed": 66,
+  "fail_reasons": {
+    "net::ERR_SSL_PROTOCOL_ERROR": 2,
+    "timeout": 1,
+    "hard-deadline": 24,
+    "CDP Page.navigate timed out": 1,
+    "CDP Target.createTarget timed out": 38
+  },
+  "per_page_ms": {
+    "avg": 13033,
+    "median": 11518,
+    "p95": 33613,
+    "max": 33853
+  },
+  "pages_per_min": 28
+}
+== cooldown 15s ==
+== [2/2] CAMOFOX ==
+camofox server pid: 26142
+[camofox] 10/100 done, 7s elapsed
+[camofox] 20/100 done, 14s elapsed
+[camofox] 30/100 done, 22s elapsed
+[camofox] 40/100 done, 28s elapsed
+[camofox] 50/100 done, 37s elapsed
+[camofox] 60/100 done, 53s elapsed
+[camofox] 70/100 done, 60s elapsed
+[camofox] 80/100 done, 90s elapsed
+[camofox] 90/100 done, 120s elapsed
+[camofox] 100/100 done, 150s elapsed
+{
+  "engine": "camofox",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 149.8,
+  "ok": 64,
+  "failed": 36,
+  "fail_reasons": {
+    "HTTP 503: {\"error\":\"Browser session expired. Retry to get a ": 7,
+    "The operation was aborted due to timeout": 27,
+    "HTTP 500: {\"error\":\"tab create timed out after 30000ms\",\"ret": 2
+  },
+  "per_page_ms": {
+    "avg": 7922,
+    "median": 7153,
+    "p95": 13289,
+    "max": 21304
+  },
+  "pages_per_min": 40.1
+}
+== done ==
