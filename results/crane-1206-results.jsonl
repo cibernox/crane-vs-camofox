@@ -1,0 +1,100 @@
+{"url":"https://docs.astro.build/en/getting-started/","ok":true,"ms":2636,"title":"Getting started | Docs","finalUrl":"https://docs.astro.build/en/getting-started/","n":1}
+{"url":"https://vite.dev/guide/","ok":true,"ms":2636,"title":"Getting Started | Vite","finalUrl":"https://vite.dev/guide/","n":2}
+{"url":"https://tailwindcss.com/docs/installation","ok":true,"ms":3822,"title":"Installing Tailwind CSS with Vite - Tailwind CSS","finalUrl":"https://tailwindcss.com/docs/installation/using-vite","n":3}
+{"url":"https://nextjs.org/docs/app","ok":true,"ms":4512,"title":"App Router","finalUrl":"https://nextjs.org/docs/app","n":4}
+{"url":"https://nuxt.com/docs/getting-started/introduction","ok":true,"ms":4512,"title":"Introduction · Get Started with Nuxt v4","finalUrl":"https://nuxt.com/docs/4.x/getting-started/introduction","n":5}
+{"url":"https://svelte.dev/docs/svelte/overview","ok":true,"ms":5245,"title":"Overview • Svelte Docs","finalUrl":"https://svelte.dev/docs/svelte/overview","n":6}
+{"url":"https://vuejs.org/guide/introduction.html","ok":true,"ms":5245,"title":"Introduction | Vue.js","finalUrl":"https://vuejs.org/guide/introduction.html","n":7}
+{"url":"https://htmx.org/","ok":true,"ms":6107,"title":"","finalUrl":"https://github.com/sponsors/bigskysoftware/button","n":8}
+{"url":"https://d3js.org/getting-started","ok":true,"ms":4588,"title":"Getting started | D3 by Observable","finalUrl":"https://d3js.org/getting-started","n":9}
+{"url":"https://threejs.org/manual/","ok":true,"ms":4940,"title":"three.js manual","finalUrl":"https://threejs.org/manual/","n":10}
+{"url":"https://alpinejs.dev/start-here","ok":true,"ms":8171,"title":"Start Here — Alpine.js","finalUrl":"https://alpinejs.dev/start-here","n":11}
+{"url":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","ok":true,"ms":4771,"title":"Fetch API - Web APIs | MDN","finalUrl":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","n":12}
+{"url":"https://fabricjs.com/","ok":true,"ms":5931,"title":"Fabric.js Javascript Library","finalUrl":"https://www.fabricjs.com/","n":13}
+{"url":"https://www.highcharts.com/","ok":true,"ms":8146,"title":"","finalUrl":"about:blank","n":14}
+{"url":"https://www.npmjs.com/package/zod","ok":true,"ms":10422,"title":"zod - npm","finalUrl":"https://www.npmjs.com/package/zod","n":15}
+{"url":"https://pkg.go.dev/encoding/json","ok":true,"ms":17432,"title":"json package - encoding/json - Go Packages","finalUrl":"https://pkg.go.dev/encoding/json","n":16}
+{"url":"https://pypi.org/project/fastapi/","ok":true,"ms":19389,"title":"fastapi · PyPI","finalUrl":"https://pypi.org/project/fastapi/","n":17}
+{"url":"https://react.dev/learn/state-a-components-memory","ok":false,"ms":30705,"err":"timeout","n":18}
+{"url":"https://plotly.com/javascript/","ok":false,"ms":31822,"err":"timeout","n":19}
+{"url":"https://www.mapbox.com/","ok":false,"ms":31568,"err":"timeout","n":20}
+{"url":"https://hub.docker.com/_/postgres","ok":true,"ms":30890,"title":"postgres - Official Image | Docker Hub","finalUrl":"https://hub.docker.com/_/postgres","n":21}
+{"url":"https://docs.deno.com/runtime/","ok":true,"ms":24016,"title":"Get started with Deno | Deno Docs","finalUrl":"https://docs.deno.com/runtime/","n":22}
+{"url":"https://doc.rust-lang.org/book/","ok":true,"ms":30557,"title":"The Rust Programming Language - The Rust Programming Language","finalUrl":"https://doc.rust-lang.org/book/","n":23}
+{"url":"https://bun.sh/","ok":true,"ms":17090,"title":"Bun — A fast all-in-one JavaScript runtime","finalUrl":"https://bun.sh/","n":24}
+{"url":"https://go.dev/doc/effective_go","ok":true,"ms":32904,"title":"Effective Go - The Go Programming Language","finalUrl":"https://go.dev/doc/effective_go","n":25}
+{"url":"https://docs.python.org/3/library/asyncio.html","ok":true,"ms":30638,"title":"asyncio — Asynchronous I/O — Python 3.15.2 documentation","finalUrl":"https://docs.python.org/3/library/asyncio.html","n":26}
+{"url":"https://github.com/sveltejs/svelte","ok":true,"ms":17260,"title":"GitHub - sveltejs/svelte: web development for the rest of us · GitHub","finalUrl":"https://github.com/sveltejs/svelte","n":27}
+{"url":"https://news.ycombinator.com/","ok":true,"ms":7800,"title":"Hacker News","finalUrl":"https://news.ycombinator.com/","n":28}
+{"url":"https://stackoverflow.com/questions","ok":true,"ms":3855,"title":"","finalUrl":"about:blank","n":29}
+{"url":"https://lobste.rs/","ok":true,"ms":5574,"title":"Lobsters","finalUrl":"https://lobste.rs/","n":30}
+{"url":"https://dev.to/t/webdev","ok":true,"ms":18414,"title":"Web Development - DEV Community","finalUrl":"https://dev.to/t/webdev","n":31}
+{"url":"https://venturebeat.com/","ok":true,"ms":12656,"title":"Vercel Security Checkpoint","finalUrl":"https://venturebeat.com/","n":32}
+{"url":"https://www.wired.com/","ok":true,"ms":18522,"title":"WIRED - The Latest in Technology, Science, Culture and Business | WIRED","finalUrl":"https://www.wired.com/","n":33}
+{"url":"https://gitlab.com/gitlab-org/gitlab","ok":false,"ms":34000,"err":"hard-deadline","n":34}
+{"url":"https://arstechnica.com/","ok":false,"ms":32570,"err":"timeout","n":35}
+{"url":"https://www.theverge.com/","ok":false,"ms":32209,"err":"timeout","n":36}
+{"url":"https://www.engadget.com/","ok":false,"ms":32231,"err":"timeout","n":37}
+{"url":"https://techcrunch.com/","ok":false,"ms":32389,"err":"timeout","n":38}
+{"url":"https://www.zdnet.com/","ok":false,"ms":34000,"err":"hard-deadline","n":39}
+{"url":"https://www.bbc.com/news","ok":false,"ms":34000,"err":"hard-deadline","n":40}
+{"url":"https://www.theguardian.com/international","ok":false,"ms":34000,"err":"hard-deadline","n":41}
+{"url":"https://www.nytimes.com/","ok":false,"ms":34000,"err":"hard-deadline","n":42}
+{"url":"https://www.nbcnews.com/","ok":false,"ms":34000,"err":"hard-deadline","n":43}
+{"url":"https://apnews.com/","ok":false,"ms":34000,"err":"hard-deadline","n":44}
+{"url":"https://www.france24.com/en/","ok":true,"ms":24673,"title":"France 24 - International breaking news, top stories and headlines","finalUrl":"https://www.france24.com/en/","n":45}
+{"url":"https://www.npr.org/","ok":false,"ms":34000,"err":"hard-deadline","n":46}
+{"url":"https://www.aljazeera.com/","ok":false,"ms":34000,"err":"hard-deadline","n":47}
+{"url":"https://www.dw.com/en","ok":false,"ms":34000,"err":"hard-deadline","n":48}
+{"url":"https://www.politico.com/","ok":false,"ms":31790,"err":"timeout","n":49}
+{"url":"https://www.forbes.com/","ok":false,"ms":33550,"err":"timeout","n":50}
+{"url":"https://www.theatlantic.com/","ok":false,"ms":34000,"err":"hard-deadline","n":51}
+{"url":"https://www.newyorker.com/","ok":false,"ms":34000,"err":"hard-deadline","n":52}
+{"url":"https://time.com/","ok":false,"ms":34000,"err":"hard-deadline","n":53}
+{"url":"https://www.usatoday.com/","ok":false,"ms":34000,"err":"hard-deadline","n":54}
+{"url":"https://www.cnn.com/","ok":false,"ms":34000,"err":"hard-deadline","n":55}
+{"url":"https://www.rottentomatoes.com/","ok":false,"ms":20001,"err":"CDP Page.enable timed out","n":56}
+{"url":"https://www.cnbc.com/","ok":false,"ms":34000,"err":"hard-deadline","n":57}
+{"url":"https://finance.yahoo.com/","ok":false,"ms":34000,"err":"hard-deadline","n":58}
+{"url":"https://coinmarketcap.com/","ok":false,"ms":34000,"err":"hard-deadline","n":59}
+{"url":"https://www.coindesk.com/","ok":false,"ms":34000,"err":"hard-deadline","n":60}
+{"url":"https://letterboxd.com/","ok":false,"ms":20001,"err":"CDP Page.enable timed out","n":61}
+{"url":"https://www.imdb.com/title/tt0133093/","ok":false,"ms":34000,"err":"hard-deadline","n":62}
+{"url":"https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M","ok":true,"ms":18385,"title":"Today’s Top Hits | Spotify Playlist","finalUrl":"https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M","n":63}
+{"url":"https://genius.com/","ok":true,"ms":25610,"title":"Genius | Song Lyrics & Knowledge","finalUrl":"https://genius.com/","n":64}
+{"url":"https://soundcloud.com/discover","ok":true,"ms":23520,"title":"Discover the top streamed music and songs online on Soundcloud","finalUrl":"https://soundcloud.com/discover","n":65}
+{"url":"https://itch.io/","ok":true,"ms":22088,"title":"Download the latest indie games - itch.io","finalUrl":"https://itch.io/","n":66}
+{"url":"https://www.ebay.com/sch/i.html?_nkw=garden+tools","ok":true,"ms":21975,"title":"Pardon Our Interruption...","finalUrl":"https://www.ebay.com/splashui/challenge?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3Dgarden%2Btools&iid=7b552108-bf7f-42e3-9b75-8ce7e04b7ad2&iim=lODMuMze&iia=tiQuMTEyet&iiz=wXaLjE2Mw**QWI","n":67}
+{"url":"https://bandcamp.com/","ok":false,"ms":34000,"err":"hard-deadline","n":68}
+{"url":"https://store.steampowered.com/","ok":false,"ms":34000,"err":"hard-deadline","n":69}
+{"url":"https://www.epicgames.com/store/en-US/","ok":false,"ms":34000,"err":"hard-deadline","n":70}
+{"url":"https://www.gog.com/","ok":false,"ms":34000,"err":"hard-deadline","n":71}
+{"url":"https://www.who.int/","ok":false,"ms":32426,"err":"timeout","n":72}
+{"url":"https://old.reddit.com/r/gardening/","ok":false,"ms":34000,"err":"hard-deadline","n":73}
+{"url":"https://unsplash.com/","ok":true,"ms":28496,"title":"Checking your browser before accessing unsplash.com","finalUrl":"https://unsplash.com/.within.website?redir=%2F","n":74}
+{"url":"https://www.goodreads.com/","ok":false,"ms":34000,"err":"hard-deadline","n":75}
+{"url":"https://www.pexels.com/","ok":false,"ms":34000,"err":"hard-deadline","n":76}
+{"url":"https://pixabay.com/","ok":false,"ms":34000,"err":"hard-deadline","n":77}
+{"url":"https://vercel.com/","ok":true,"ms":24904,"title":"Agentic Infrastructure - Vercel","finalUrl":"https://vercel.com/","n":78}
+{"url":"https://codesandbox.io/","ok":true,"ms":28144,"title":"CodeSandbox: Instant Cloud Development Environments","finalUrl":"https://codesandbox.io/","n":79}
+{"url":"https://www.cloudflare.com/","ok":true,"ms":22217,"title":"Cloudflare: Build for the agent era","finalUrl":"https://www.cloudflare.com/","n":80}
+{"url":"https://caniuse.com/","ok":false,"ms":34000,"err":"hard-deadline","n":81}
+{"url":"https://fonts.google.com/","ok":false,"ms":34000,"err":"hard-deadline","n":82}
+{"url":"https://codepen.io/","ok":false,"ms":34000,"err":"hard-deadline","n":83}
+{"url":"https://fly.io/","ok":true,"ms":29442,"title":"Fly.io | Deploy apps and agents on hardware-isolated VMs","finalUrl":"https://fly.io/","n":84}
+{"url":"https://www.netlify.com/","ok":false,"ms":33503,"err":"timeout","n":85}
+{"url":"https://supabase.com/","ok":true,"ms":20969,"title":"Supabase | The Postgres Development Platform","finalUrl":"https://supabase.com/","n":86}
+{"url":"https://planetscale.com/","ok":true,"ms":21007,"title":"PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres","finalUrl":"https://planetscale.com/","n":87}
+{"url":"https://neon.com/","ok":true,"ms":27249,"title":"Neon — Postgres backends for apps and agents","finalUrl":"https://neon.com/","n":88}
+{"url":"https://render.com/","ok":false,"ms":34000,"err":"hard-deadline","n":89}
+{"url":"https://www.mongodb.com/","ok":false,"ms":34000,"err":"hard-deadline","n":90}
+{"url":"https://redis.io/","ok":false,"ms":34000,"err":"hard-deadline","n":91}
+{"url":"https://www.elastic.co/","ok":false,"ms":34000,"err":"hard-deadline","n":92}
+{"url":"https://www.datadoghq.com/","ok":false,"ms":34000,"err":"hard-deadline","n":93}
+{"url":"https://sentry.io/","ok":false,"ms":34000,"err":"hard-deadline","n":94}
+{"url":"https://posthog.com/","ok":false,"ms":34000,"err":"hard-deadline","n":95}
+{"url":"https://ghost.org/","ok":false,"ms":34000,"err":"hard-deadline","n":96}
+{"url":"https://medium.com/tag/artificial-intelligence","ok":false,"ms":34000,"err":"hard-deadline","n":97}
+{"url":"https://www.producthunt.com/","ok":true,"ms":25950,"title":"","finalUrl":"about:blank","n":98}
+{"url":"https://www.substack.com/","ok":true,"ms":32764,"title":"","finalUrl":"about:blank","n":99}
+{"url":"https://www.nasa.gov/","ok":true,"ms":25129,"title":"NASA","finalUrl":"https://www.nasa.gov/","n":100}

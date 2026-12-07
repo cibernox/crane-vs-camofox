@@ -1,0 +1,20 @@
+{
+  "engine": "crane",
+  "pages": 21,
+  "concurrency": 5,
+  "timeout_ms": 30000,
+  "wall_s": 123.2,
+  "ok": 8,
+  "failed": 13,
+  "fail_reasons": {
+    "timeout": 7,
+    "hard-deadline": 6
+  },
+  "per_page_ms": {
+    "avg": 19977,
+    "median": 19769,
+    "p95": 31995,
+    "max": 31995
+  },
+  "pages_per_min": 10.2
+}
