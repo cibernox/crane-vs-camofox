@@ -1,0 +1,36 @@
+{
+  "mode": "fresh",
+  "pages_target": 24,
+  "pages_run": 24,
+  "concurrency": 1,
+  "timeout_ms": 20000,
+  "wall_s": 135.9,
+  "ok": 22,
+  "failed": 2,
+  "fail_reasons": {
+    "timeout-or-deadline": 2
+  },
+  "load_ms": {
+    "median": 1686,
+    "p95": 7254,
+    "max": 7375
+  },
+  "windows": [
+    {
+      "pages": "1-10",
+      "ok": 9,
+      "median_load_ms": 1422
+    },
+    {
+      "pages": "11-20",
+      "ok": 9,
+      "median_load_ms": 1461
+    },
+    {
+      "pages": "21-24",
+      "ok": 4,
+      "median_load_ms": 5869
+    }
+  ],
+  "degradation_onset_window": "21-24"
+}

@@ -1,0 +1,21 @@
+{
+  "engine": "crane",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 268.3,
+  "ok": 47,
+  "failed": 53,
+  "fail_reasons": {
+    "timeout": 11,
+    "hard-deadline": 40,
+    "CDP Page.enable timed out": 2
+  },
+  "per_page_ms": {
+    "avg": 16834,
+    "median": 18414,
+    "p95": 30890,
+    "max": 32904
+  },
+  "pages_per_min": 22.4
+}

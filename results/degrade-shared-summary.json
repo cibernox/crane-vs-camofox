@@ -1,0 +1,56 @@
+{
+  "mode": "shared",
+  "pages_target": 60,
+  "pages_run": 64,
+  "concurrency": 5,
+  "timeout_ms": 20000,
+  "wall_s": 133.3,
+  "ok": 61,
+  "failed": 3,
+  "fail_reasons": {
+    "timeout-or-deadline": 3
+  },
+  "load_ms": {
+    "median": 8768,
+    "p95": 17419,
+    "max": 19173
+  },
+  "windows": [
+    {
+      "pages": "1-10",
+      "ok": 10,
+      "median_load_ms": 9113
+    },
+    {
+      "pages": "11-20",
+      "ok": 10,
+      "median_load_ms": 9576
+    },
+    {
+      "pages": "21-30",
+      "ok": 10,
+      "median_load_ms": 10935
+    },
+    {
+      "pages": "31-40",
+      "ok": 9,
+      "median_load_ms": 10549
+    },
+    {
+      "pages": "41-50",
+      "ok": 8,
+      "median_load_ms": 9209
+    },
+    {
+      "pages": "51-60",
+      "ok": 10,
+      "median_load_ms": 7324
+    },
+    {
+      "pages": "61-64",
+      "ok": 4,
+      "median_load_ms": 10564
+    }
+  ],
+  "degradation_onset_window": null
+}

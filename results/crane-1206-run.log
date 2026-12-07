@@ -1,0 +1,31 @@
+[crane] 10/100 done, 8s elapsed
+[crane] 20/100 done, 36s elapsed
+[crane] 30/100 done, 45s elapsed
+[crane] 40/100 done, 79s elapsed
+[crane] 50/100 done, 112s elapsed
+[crane] 60/100 done, 144s elapsed
+[crane] 70/100 done, 176s elapsed
+[crane] 80/100 done, 209s elapsed
+[crane] 90/100 done, 243s elapsed
+[crane] 100/100 done, 268s elapsed
+{
+  "engine": "crane",
+  "pages": 100,
+  "concurrency": 10,
+  "timeout_ms": 30000,
+  "wall_s": 268.3,
+  "ok": 47,
+  "failed": 53,
+  "fail_reasons": {
+    "timeout": 11,
+    "hard-deadline": 40,
+    "CDP Page.enable timed out": 2
+  },
+  "per_page_ms": {
+    "avg": 16834,
+    "median": 18414,
+    "p95": 30890,
+    "max": 32904
+  },
+  "pages_per_min": 22.4
+}

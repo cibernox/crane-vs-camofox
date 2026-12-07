@@ -1,0 +1,21 @@
+{"url":"https://bandcamp.com/","ok":true,"ms":17615,"title":"Bandcamp","finalUrl":"https://bandcamp.com/","n":1}
+{"url":"https://www.who.int/","ok":false,"ms":30175,"err":"timeout","n":2}
+{"url":"https://store.steampowered.com/","ok":false,"ms":30464,"err":"timeout","n":3}
+{"url":"https://www.gog.com/","ok":false,"ms":30719,"err":"timeout","n":4}
+{"url":"https://www.epicgames.com/store/en-US/","ok":false,"ms":34000,"err":"hard-deadline","n":5}
+{"url":"https://www.goodreads.com/","ok":true,"ms":8788,"title":"","finalUrl":"https://www.goodreads.com/","n":6}
+{"url":"https://pixabay.com/","ok":true,"ms":15700,"title":"6.4 million+ Stunning Free Images to Use Anywhere - Pixabay","finalUrl":"https://pixabay.com/","n":7}
+{"url":"https://old.reddit.com/r/gardening/","ok":false,"ms":34000,"err":"hard-deadline","n":8}
+{"url":"https://www.pexels.com/","ok":true,"ms":21170,"title":"Free Stock Photos, Royalty Free Stock Images & Copyright Free Pictures · Pexels","finalUrl":"https://www.pexels.com/","n":9}
+{"url":"https://caniuse.com/","ok":true,"ms":19769,"title":"Can I use... Support tables for HTML5, CSS3, etc","finalUrl":"https://caniuse.com/","n":10}
+{"url":"https://codepen.io/","ok":true,"ms":12871,"title":"CodePen – Online Code Editor For Building & Deploying Websites","finalUrl":"https://codepen.io/","n":11}
+{"url":"https://fonts.google.com/","ok":false,"ms":33822,"err":"timeout","n":12}
+{"url":"https://www.netlify.com/","ok":false,"ms":32504,"err":"timeout","n":13}
+{"url":"https://render.com/","ok":false,"ms":32743,"err":"timeout","n":14}
+{"url":"https://www.mongodb.com/","ok":false,"ms":34000,"err":"hard-deadline","n":15}
+{"url":"https://redis.io/","ok":true,"ms":31995,"title":"Redis - Real-time data for agents & apps","finalUrl":"https://redis.io/","n":16}
+{"url":"https://www.elastic.co/","ok":false,"ms":34000,"err":"hard-deadline","n":17}
+{"url":"https://www.datadoghq.com/","ok":false,"ms":34000,"err":"hard-deadline","n":18}
+{"url":"https://sentry.io/","ok":false,"ms":34000,"err":"hard-deadline","n":19}
+{"url":"https://posthog.com/","ok":false,"ms":33448,"err":"timeout","n":20}
+{"url":"https://ghost.org/","ok":true,"ms":31908,"title":"Ghost: The best open source blog & newsletter platform","finalUrl":"https://ghost.org/","n":21}
