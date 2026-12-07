@@ -1,0 +1,188 @@
+  (crane) crane-nightly 2026-12-06 (462dfd2c2)
+DevTools listening on ws://127.0.0.1:9400/devtools/browser/D9F2D4A7EDE25F73E70B7CD2B8EE9C7F
+Press Ctrl-C to stop.
+  (crane) [tab 2] Navigating to https://example.com/
+  (crane) [tab 2] Navigated to https://example.com/ (200)
+  (crane) Closed tab 2
+  (crane) [tab 2] Navigating to https://bandcamp.com/
+  (crane) [tab 3] Navigating to https://store.steampowered.com/
+  (crane) [tab 4] Navigating to https://www.epicgames.com/store/en-US/
+  (crane) [tab 5] Navigating to https://www.gog.com/
+[tab 6] Navigating to https://www.who.int/
+  (crane) [tab 6] Navigated to https://www.who.int/ (200)
+  (crane) [tab 2] Navigated to https://bandcamp.com/ (200)
+  (crane) [tab 3] Navigated to https://store.steampowered.com/ (200)
+  (crane) [tab 5] Navigated to https://www.gog.com/es/ (200)
+  (crane) [tab 2] [console.info] CookieComm started listening
+  (crane) [tab 2] [console.debug] hiding params [from, ui_context] from url 
+  (crane) [tab 2] Navigated to https://bandcamp.com/ (same-document)
+  (crane) Navigating to https://www.googletagmanager.com/ns.html?id=GTM-TKFS52TF
+  (crane) [tab 2] [console.debug] fetching editorial recommendations
+  (crane) [tab 2] [console.info] user not opted in: skipping Tracker record.
+  (crane) [tab 6] [console.log] JQMIGRATE: Migrate is installed, version 3.5.2
+  (crane) [tab 2] [console.error] Hydration completed but contains mismatches.
+  (crane) [tab 6] [console.warn] NotSupportedError: This feature is not yet implemented
+    at ij.applyNavigatorVariables (https://cdn.fundraiseup.com/widget/AMEEWKFZ:372:10385)
+    at new ij (https://cdn.fundraiseup.com/widget/AMEEWKFZ:372:7272)
+    at iQ.start (https://cdn.fundraiseup.com/widget/AMEEWKFZ:372:15175)
+    at https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:2190
+    at n.get (https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:27031)
+    at https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:26389
+    at Object.F (https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:26746)
+    at o (https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:51106)
+    at https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:57049
+    at https://cdn.fundraiseup.com/widget/AMEEWKFZ:413:57057
+  (crane) Navigated to https://www.googletagmanager.com/ns.html?id=GTM-TKFS52TF (200)
+  (crane) Navigating to https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k=6LeBNSocAAAAADrhkgX9-hQq4E4K1P_HVzB7IDFD&co=aHR0cHM6Ly9iYW5kY2FtcC5jb206NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=tjygimyoc9r0
+  (crane) [tab 2] [console.debug] Checking if cookie dialog is hidden after mounting {$dialog: <div data-v-f0929980="" class="g-dialog cookie-dialog-initial cookie-control dialog" aria-labelledby="v-0-0-0" data-nosnippet="" aria-modal="true" role="dialog" tabindex="-1" style="max-width: 400px;"><!----><div data-v-4fdebc03="" class="heading title"><h2 data-v-4fdebc03="" id="v-0-0-0" class="tit…}
+  (crane) [tab 2] [console.warn] CookieControlDialog offsetHeight/Width is zero. Closing to release scroll lock.
+  (crane) [tab 2] [console.debug] CookieComm<cart, 308175875> setting cookie _comm_835667706 {channel: 'cart', senderId: 308175875, timestamp: 1796680728945.875, data: {numItems: null, sentAt: 1796680725947, seq: 0, senderId: 308175875}}
+  (crane) [tab 4] Navigated to https://store.epicgames.com/?lang=en-US (200)
+  (crane) Navigated to https://www.recaptcha.net/recaptcha/enterprise/anchor?ar=1&k=6LeBNSocAAAAADrhkgX9-hQq4E4K1P_HVzB7IDFD&co=aHR0cHM6Ly9iYW5kY2FtcC5jb206NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=tjygimyoc9r0 (200)
+  (crane) [tab 2] [console.warn] FraudReCaptcha: timed out after 5000ms executing visit_homepage
+  (crane) Navigated to https://www.who.int/ (same-document)
+  (crane) Navigated to https://www.who.int/ (same-document)
+  (crane) Navigated to https://www.who.int/ (same-document)
+  (crane) [tab 4] Navigated to https://store.epicgames.com/?lang=en-US (same-document)
+  (crane) [tab 4] Navigated to https://store.epicgames.com/?lang=en-US (same-document)
+  (crane) [tab 4] [console.warn] Epic tracking not available - window._epicTracking not found
+[tab 4] [console.info] Queued tracking event: FlowRider (1 in queue)
+  (crane) [tab 5] [console.warn] EventBus is duplicated!
+  (crane) [tab 2] [console.info] no events to send
+  (crane) [tab 2] [console.info] no events to send
+  (crane) Closed tab 4
+  (crane) Closed tab 8
+  (crane) Closed tab 5
+  (crane) Closed tab 7
+  (crane) [tab 3] Navigating to https://old.reddit.com/r/gardening/
+  (crane) [tab 4] Navigating to https://www.goodreads.com/
+[tab 5] Navigating to https://www.pexels.com/
+  (crane) [tab 6] Navigating to https://pixabay.com/
+  (crane) Closed tab 6
+  (crane) [tab 6] Navigating to https://caniuse.com/
+  (crane) [tab 3] Navigated to https://www.goodreads.com/ (200)
+  (crane) [tab 4] Navigated to https://www.pexels.com/ (200)
+  (crane) [tab 5] Navigated to https://pixabay.com/ (200)
+  (crane) [tab 2] Navigated to https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold.reddit.com%2Fr%2Fgardening%2F (200)
+  (crane) Navigating to about:srcdoc
+  (crane) [tab 6] Navigated to https://caniuse.com/ (200)
+  (crane) [tab 4] Navigated to https://www.pexels.com/ (same-document)
+  (crane) [tab 2] [console.log] Navigation listeners online
+  (crane) Navigation aborted (stopped)
+  (crane) Navigating to https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fwww.goodreads.com
+  (crane) Closed tab 35
+  (crane) [tab 6] Navigating to https://fonts.google.com/
+  (crane) Navigating to https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ&co=aHR0cHM6Ly9vbGQucmVkZGl0LmNvbTo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=y07j3ob4obhp
+  (crane) Navigating to https://pagead2.googlesyndication.com/pagead/html/r20261207/r20190131/zrt_lookup.html
+  (crane) Navigating to https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-3347535679733957&output=html&h=90&slotname=1205929339&adk=3550829770&adf=527848370&pi=t.ma~as.1205929339&abgtt=9&w=728&lmt=1796680770&format=728x90&url=https%3A%2F%2Fcaniuse.com%2F&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&dt=1796680769334&bpp=16&bdt=4797&idt=1073&shv=r20261207&mjsv=m202612020101&ptt=9&saldr=aa&abxe=1&eoidce=1&correlator=7131031927686&frm=20&pv=2&u_tz=60&u_his=1&u_h=1080&u_w=1920&u_ah=1040&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=0&bih=0&scr_x=0&scr_y=0&eid=95411583%2C95411883%2C95412251%2C95340253%2C95340255&oid=2&pvsid=5849207965287399&tmod=36365070&uas=0&nvt=1&fc=768&brdim=0%2C0%2C0%2C0%2C1920%2C%2C1024%2C768%2C1024%2C768&vis=1&rsz=%7C%7CepoEbr%7C&abl=CS&pfx=0&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=1089
+  (crane) Navigated to https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fwww.goodreads.com (200)
+  (crane) Navigating to https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-3347535679733957&output=html&adk=1812271804&adf=3025194257&abgtt=9&lmt=1796680770&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C26%3A16384%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fcaniuse.com%2F&pra=7&aiof=14&asro=0&itsi=-1&aimartd=4&aieuf=1&aicrs=1&dt=1796680769350&bpp=5&bdt=4813&idt=1624&shv=r20261207&mjsv=m202612020101&ptt=9&saldr=aa&abxe=1&eoidce=1&prev_fmts=728x90&nras=1&correlator=7131031927686&frm=20&pv=1&u_tz=60&u_his=1&u_h=1080&u_w=1920&u_ah=1040&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=0&bih=0&scr_x=0&scr_y=0&eid=95411583%2C95411883%2C95412251%2C95340253%2C95340255&oid=2&pvsid=5849207965287399&tmod=36365070&uas=0&nvt=1&fsapi=1&fc=768&brdim=0%2C0%2C0%2C0%2C1920%2C%2C1024%2C768%2C1024%2C768&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=2&uci=a!2&fsb=1&dtd=1629
+  (crane) [tab 5] [console.log] pathFromState /
+  (crane) [tab 5] [console.log] handleRouteChange {name: 'home', params: {}}
+  (crane) Closed tab 33
+  (crane) [tab 5] Navigated to https://fonts.google.com/ (200)
+  (crane) Navigated to https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LfirrMoAAAAAHZOipvza4kpp_VtTwLNuXVwURNQ&co=aHR0cHM6Ly9vbGQucmVkZGl0LmNvbTo0NDM.&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=y07j3ob4obhp (200)
+  (crane) Navigated to https://pagead2.googlesyndication.com/pagead/html/r20261207/r20190131/zrt_lookup.html (200)
+  (crane) [tab 6] Navigating to https://codepen.io/
+  (crane) warning(intersection_observer): invoking an intersection observer's callback failed: OperationFailed
+  (crane) Closed tab 34
+  (crane) [tab 6] Navigating to https://www.netlify.com/
+  (crane) Navigated to https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-3347535679733957&output=html&h=90&slotname=1205929339&adk=3550829770&adf=527848370&pi=t.ma~as.1205929339&abgtt=9&w=728&lmt=1796680770&format=728x90&url=https%3A%2F%2Fcaniuse.com%2F&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&dt=1796680769334&bpp=16&bdt=4797&idt=1073&shv=r20261207&mjsv=m202612020101&ptt=9&saldr=aa&abxe=1&eoidce=1&correlator=7131031927686&frm=20&pv=2&u_tz=60&u_his=1&u_h=1080&u_w=1920&u_ah=1040&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=0&bih=0&scr_x=0&scr_y=0&eid=95411583%2C95411883%2C95412251%2C95340253%2C95340255&oid=2&pvsid=5849207965287399&tmod=36365070&uas=0&nvt=1&fc=768&brdim=0%2C0%2C0%2C0%2C1920%2C%2C1024%2C768%2C1024%2C768&vis=1&rsz=%7C%7CepoEbr%7C&abl=CS&pfx=0&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=1089 (200)
+  (crane) [tab 4] Navigated to https://fonts.google.com/ (same-document)
+  (crane) [tab 5] Navigated to https://codepen.io/ (200)
+  (crane) [tab 4] Navigated to https://fonts.google.com/ (same-document)
+  (crane) Closed tab 32
+  (crane) Navigated to https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-3347535679733957&output=html&adk=1812271804&adf=3025194257&abgtt=9&lmt=1796680770&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C26%3A16384%2C30%3A1048576%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fcaniuse.com%2F&pra=7&aiof=14&asro=0&itsi=-1&aimartd=4&aieuf=1&aicrs=1&dt=1796680769350&bpp=5&bdt=4813&idt=1624&shv=r20261207&mjsv=m202612020101&ptt=9&saldr=aa&abxe=1&eoidce=1&prev_fmts=728x90&nras=1&correlator=7131031927686&frm=20&pv=1&u_tz=60&u_his=1&u_h=1080&u_w=1920&u_ah=1040&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=0&bih=0&scr_x=0&scr_y=0&eid=95411583%2C95411883%2C95412251%2C95340253%2C95340255&oid=2&pvsid=5849207965287399&tmod=36365070&uas=0&nvt=1&fsapi=1&fc=768&brdim=0%2C0%2C0%2C0%2C1920%2C%2C1024%2C768%2C1024%2C768&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=2&uci=a!2&fsb=1&dtd=1629 (200)
+  (crane) [tab 6] Navigating to https://render.com/
+  (crane) [tab 5] Navigated to https://www.netlify.com/ (200)
+  (crane) [tab 6] Navigated to https://render.com/ (200)
+[crane] 10/21 done, 54s elapsed
+  (crane) Navigated to https://pagead2.googlesyndication.com/pagead/ads?client=ca-pub-3347535679733957&output=html&h=90&slotname=1205929339&adk=3550829770&adf=527848370&pi=t.ma~as.1205929339&abgtt=9&w=728&lmt=1796680770&format=728x90&url=https%3A%2F%2Fcaniuse.com%2F&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&dt=1796680769334&bpp=16&bdt=4797&idt=1073&shv=r20261207&mjsv=m202612020101&ptt=9&saldr=aa&abxe=1&eoidce=1&correlator=7131031927686&frm=20&pv=2&u_tz=60&u_his=1&u_h=1080&u_w=1920&u_ah=1040&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=0&bih=0&scr_x=0&scr_y=0&eid=95411583%2C95411883%2C95412251%2C95340253%2C95340255&oid=2&pvsid=5849207965287399&tmod=36365070&uas=0&nvt=1&fc=768&brdim=0%2C0%2C0%2C0%2C1920%2C%2C1024%2C768%2C1024%2C768&vis=1&rsz=%7C%7CepoEbr%7C&abl=CS&pfx=0&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=1089 (same-document)
+  (crane) Closed tab 66
+  (crane) [tab 4] Navigated to https://www.netlify.com/ (same-document)
+  (crane) Closed tab 38
+  (crane) [tab 5] Navigating to https://www.mongodb.com/
+  (crane) [tab 6] Navigating to https://redis.io/
+  (crane) [tab 4] Navigated to https://render.com/ (same-document)
+  (crane) [tab 4] [console.log] Hi there! You're looking at Render version fe2a5277f.
+  (crane) [tab 5] Navigated to https://www.mongodb.com/ (200)
+  (crane) [tab 6] Navigated to https://redis.io/ (200)
+  (crane) [tab 3] [exception] Uncaught NotSupportedError: This feature is not yet implemented
+    at https://www.netlify.com/_astro/PixelIcon.astro_astro_type_script_index_0_lang.DyR-e9Rn.js:1:675
+  (crane) [tab 3] Navigated to https://www.netlify.com/ (same-document)
+  (crane) Navigating to about:srcdoc
+  (crane) Navigation aborted (stopped)
+  (crane) Navigating to https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6Lck4YwlAAAAAEIE1hR--varWp0qu9F-8-emQn2v&co=aHR0cHM6Ly93d3cubmV0bGlmeS5jb206NDQz&hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=thd662vt9r6k
+  (crane) [tab 5] [console.warn] usePersonalize must be used within a PersonalizeProvider
+  (crane) [tab 5] Navigated to https://www.mongodb.com/ (same-document)
+  (crane) [tab 5] [console.warn] Personalize project Id is empty, skipping personalize sdk initialization
+  (crane) Closed tab 48
+  (crane) Navigation aborted (stopped)
+  (crane) Closed tab 74
+  (crane) Closed tab 81
+  (crane) [tab 4] Navigating to https://www.elastic.co/
+  (crane) [tab 2] [console.error] {err: Error: waitUntil: timed out
+    at s (https://www.mongodb.com/:1:86315)} Unhandled promise rejection
+[tab 2] [rejection] Uncaught (in promise) Error: waitUntil: timed out
+  (crane) [tab 3] Navigated to https://redis.io/ (same-document)
+  (crane) Closed tab 91
+  (crane) Closed tab 94
+  (crane) [tab 3] Navigating to https://www.datadoghq.com/
+  (crane) [tab 4] Navigating to https://sentry.io/
+  (crane) [tab 5] Navigating to https://posthog.com/
+  (crane) [tab 6] Navigating to https://ghost.org/
+  (crane) [tab 2] Navigated to https://www.elastic.co/ (200)
+  (crane) [tab 3] Navigated to https://www.datadoghq.com/ (200)
+  (crane) [tab 6] Navigated to https://ghost.org/ (200)
+  (crane) Navigating to https://a18132920325.cdn.optimizely.com/client_storage/a18132920325.html
+  (crane) [tab 2] [console.warn] [Elastic APM] Unknown config options are specified for RUM agent: stackTraceLimit
+  (crane) [tab 2] Navigated to https://www.elastic.co/ (same-document)
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #425; visit https://reactjs.org/docs/error-decoder.html?invariant=425 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:40261
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:46552
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:46552
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:46552
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:46552
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:46552
+  (crane) [tab 2] [exception] Uncaught Error: Minified React error #423; visit https://reactjs.org/docs/error-decoder.html?invariant=423 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at https://www.elastic.co/_next/static/chunks/framework-b21a9a9d949ebca4.js:1:120714
+  (crane) [tab 5] Navigated to https://posthog.com/ (200)
+  (crane) [tab 4] Navigated to https://sentry.io/welcome/ (200)
+  (crane) Navigated to https://a18132920325.cdn.optimizely.com/client_storage/a18132920325.html (200)
+  (crane) Navigating to https://ghost.org/renders/dashboard.eb80ec17e1c8b6217fa6f3bbed22b02c9c17dc823fee9e3637031b5f7b9e72a8.html
+  (crane) Navigating to https://ghost.org/renders/themes.b398a329846fa32a5f97d097512293162a637cf4498a239056593fd80face678.html
+  (crane) Navigating to https://ghost.org/renders/editor.05c8dc425244d38a70d5c92f34212a34dd858c44e26ee9c82a8043654c6ba97f.html
+  (crane) Navigating to https://ghost.org/renders/portal.c93372cf63698de7c5b22f79633106e676376e0df6ab1c035d8e05c12cefc416.html
+  (crane) Navigating to https://ghost.org/renders/members.fbcd9581418b3f8d057a508726acab18a7e1e4e1ecb0e6b1917b8ca8ef4ace7f.html
+  (crane) Navigating to https://ghbtns.com/github-btn.html?user=tryghost&repo=ghost&type=star&count=true
+  (crane) Navigating to https://webops-gtm.datadoghq.com/_/service_worker/6c10/sw_iframe.html?origin=https%3A%2F%2Fwww.datadoghq.com&1p=1
+  (crane) Navigated to https://ghost.org/renders/dashboard.eb80ec17e1c8b6217fa6f3bbed22b02c9c17dc823fee9e3637031b5f7b9e72a8.html (200)
+[crane] 20/21 done, 122s elapsed
+  (crane) Received SIGINT, shutting down...
+  (crane) CDP server stopped
+  (crane) Navigated to https://webops-gtm.datadoghq.com/_/service_worker/6c10/sw_iframe.html?origin=https%3A%2F%2Fwww.datadoghq.com&1p=1 (200)
+{
+  "engine": "crane",
+  "pages": 21,
+  "concurrency": 5,
+  "timeout_ms": 30000,
+  "wall_s": 122.5,
+  "ok": 7,
+  "failed": 14,
+  "fail_reasons": {
+    "timeout": 7,
+    "hard-deadline": 7
+  },
+  "per_page_ms": {
+    "avg": 17880,
+    "median": 17995,
+    "p95": 29288,
+    "max": 29288
+  },
+  "pages_per_min": 10.3
+}
