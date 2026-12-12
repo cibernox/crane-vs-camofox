@@ -1,0 +1,100 @@
+{"url":"https://react.dev/learn/state-a-components-memory","ok":true,"ms":879,"title":"State: A Component's Memory – React","finalUrl":"https://react.dev/learn/state-a-components-memory","n":1}
+{"url":"https://nextjs.org/docs/app","ok":true,"ms":899,"title":"App Router","finalUrl":"https://nextjs.org/docs/app","n":2}
+{"url":"https://svelte.dev/docs/svelte/overview","ok":true,"ms":734,"title":"Overview • Svelte Docs","finalUrl":"https://svelte.dev/docs/svelte/overview","n":3}
+{"url":"https://vuejs.org/guide/introduction.html","ok":true,"ms":806,"title":"Introduction | Vue.js","finalUrl":"https://vuejs.org/guide/introduction.html","n":4}
+{"url":"https://nuxt.com/docs/getting-started/introduction","ok":true,"ms":1049,"title":"Introduction · Get Started with Nuxt v4","finalUrl":"https://nuxt.com/docs/4.x/getting-started/introduction","n":5}
+{"url":"https://vite.dev/guide/","ok":true,"ms":626,"title":"Getting Started | Vite","finalUrl":"https://vite.dev/guide/","n":6}
+{"url":"https://tailwindcss.com/docs/installation","ok":true,"ms":528,"title":"Installing Tailwind CSS with Vite - Tailwind CSS","finalUrl":"https://tailwindcss.com/docs/installation/using-vite","n":7}
+{"url":"https://docs.astro.build/en/getting-started/","ok":true,"ms":248,"title":"Getting started | Docs","finalUrl":"https://docs.astro.build/en/getting-started/","n":8}
+{"url":"https://alpinejs.dev/start-here","ok":true,"ms":994,"title":"Start Here — Alpine.js","finalUrl":"https://alpinejs.dev/start-here","n":9}
+{"url":"https://htmx.org/","ok":true,"ms":901,"title":"</> htmx - high power tools for html","finalUrl":"https://htmx.org/","n":10}
+{"url":"https://d3js.org/getting-started","ok":true,"ms":736,"title":"Getting started | D3 by Observable","finalUrl":"https://d3js.org/getting-started","n":11}
+{"url":"https://threejs.org/manual/","ok":true,"ms":626,"title":"three.js manual","finalUrl":"https://threejs.org/manual/","n":12}
+{"url":"https://plotly.com/javascript/","ok":true,"ms":1781,"title":"Open Source JavaScript Graphing & Chart Library | Plotly","finalUrl":"https://plotly.com/javascript/","n":13}
+{"url":"https://www.mapbox.com/","ok":false,"ms":45270,"err":"timeout","n":14}
+{"url":"https://www.highcharts.com/","ok":true,"ms":2571,"title":"JavaScript charting library for web apps, dashboards, grids, React and more | Highcharts | Highcharts","finalUrl":"https://www.highcharts.com/","n":15}
+{"url":"https://fabricjs.com/","ok":true,"ms":1429,"title":"Fabric.js Javascript Library","finalUrl":"https://www.fabricjs.com/","n":16}
+{"url":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","ok":true,"ms":222,"title":"Fetch API - Web APIs | MDN","finalUrl":"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API","n":17}
+{"url":"https://www.npmjs.com/package/zod","ok":true,"ms":509,"title":"Just a moment...","finalUrl":"https://www.npmjs.com/package/zod","n":18}
+{"url":"https://pypi.org/project/fastapi/","ok":true,"ms":3341,"title":"fastapi · PyPI","finalUrl":"https://pypi.org/project/fastapi/","n":19}
+{"url":"https://pkg.go.dev/encoding/json","ok":true,"ms":1176,"title":"json package - encoding/json - Go Packages","finalUrl":"https://pkg.go.dev/encoding/json","n":20}
+{"url":"https://hub.docker.com/_/postgres","ok":true,"ms":2730,"title":"postgres - Official Image | Docker Hub","finalUrl":"https://hub.docker.com/_/postgres","n":21}
+{"url":"https://go.dev/doc/effective_go","ok":true,"ms":1136,"title":"Effective Go - The Go Programming Language","finalUrl":"https://go.dev/doc/effective_go","n":22}
+{"url":"https://doc.rust-lang.org/book/","ok":true,"ms":336,"title":"The Rust Programming Language - The Rust Programming Language","finalUrl":"https://doc.rust-lang.org/book/","n":23}
+{"url":"https://docs.python.org/3/library/asyncio.html","ok":true,"ms":249,"title":"asyncio — Asynchronous I/O — Python 3.15.3 documentation","finalUrl":"https://docs.python.org/3/library/asyncio.html","n":24}
+{"url":"https://docs.deno.com/runtime/","ok":true,"ms":634,"title":"Get started with Deno | Deno Docs","finalUrl":"https://docs.deno.com/runtime/","n":25}
+{"url":"https://bun.sh/","ok":true,"ms":459,"title":"Bun — A fast all-in-one JavaScript runtime","finalUrl":"https://bun.sh/","n":26}
+{"url":"https://github.com/sveltejs/svelte","ok":true,"ms":2118,"title":"GitHub - sveltejs/svelte: web development for the rest of us · GitHub","finalUrl":"https://github.com/sveltejs/svelte","n":27}
+{"url":"https://gitlab.com/gitlab-org/gitlab","ok":true,"ms":2724,"title":"GitLab.org / GitLab · GitLab","finalUrl":"https://gitlab.com/gitlab-org/gitlab","n":28}
+{"url":"https://dev.to/t/webdev","ok":true,"ms":1420,"title":"Web Development - DEV Community","finalUrl":"https://dev.to/t/webdev","n":29}
+{"url":"https://news.ycombinator.com/","ok":true,"ms":1323,"title":"Hacker News","finalUrl":"https://news.ycombinator.com/","n":30}
+{"url":"https://lobste.rs/","ok":true,"ms":991,"title":"Lobsters","finalUrl":"https://lobste.rs/","n":31}
+{"url":"https://stackoverflow.com/questions","ok":true,"ms":318,"title":"Just a moment...","finalUrl":"https://stackoverflow.com/questions","n":32}
+{"url":"https://arstechnica.com/","ok":true,"ms":1721,"title":"Ars Technica - Serving the Technologist since 1998. News, reviews, and analysis.","finalUrl":"https://arstechnica.com/","n":33}
+{"url":"https://www.theverge.com/","ok":true,"ms":5305,"title":"The Verge","finalUrl":"https://www.theverge.com/","n":34}
+{"url":"https://www.wired.com/","ok":true,"ms":9002,"title":"WIRED - The Latest in Technology, Science, Culture and Business | WIRED","finalUrl":"https://www.wired.com/","n":35}
+{"url":"https://www.engadget.com/","ok":true,"ms":1609,"title":"Engadget | Technology News & Expert Reviews","finalUrl":"https://www.engadget.com/","n":36}
+{"url":"https://techcrunch.com/","ok":true,"ms":13612,"title":"TechCrunch | Startup and Technology News","finalUrl":"https://techcrunch.com/","n":37}
+{"url":"https://venturebeat.com/","ok":true,"ms":1014,"title":"VentureBeat | AI News & Analysis for Enterprise Leaders","finalUrl":"https://venturebeat.com/","n":38}
+{"url":"https://www.zdnet.com/","ok":true,"ms":4059,"title":"ZDNET: Tech news and advice for power users and business - ZDNET","finalUrl":"https://www.zdnet.com/","n":39}
+{"url":"https://www.bbc.com/news","ok":true,"ms":1164,"title":"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world","finalUrl":"https://www.bbc.com/news","n":40}
+{"url":"https://www.theguardian.com/international","ok":true,"ms":2474,"title":"Latest news, sport and opinion from the Guardian","finalUrl":"https://www.theguardian.com/international","n":41}
+{"url":"https://www.nytimes.com/","ok":true,"ms":12475,"title":"The New York Times","finalUrl":"https://www.nytimes.com/","n":42}
+{"url":"https://www.nbcnews.com/","ok":false,"ms":46094,"err":"timeout","n":43}
+{"url":"https://apnews.com/","ok":false,"ms":45794,"err":"timeout","n":44}
+{"url":"https://www.npr.org/","ok":true,"ms":6554,"title":"NPR - Breaking News, Analysis, Music, Arts & Podcasts : NPR","finalUrl":"https://www.npr.org/","n":45}
+{"url":"https://www.aljazeera.com/","ok":true,"ms":2336,"title":"Breaking News, World News and Video from Al Jazeera","finalUrl":"https://www.aljazeera.com/","n":46}
+{"url":"https://www.dw.com/en","ok":true,"ms":1270,"title":"News and current affairs from Germany and around the world","finalUrl":"https://www.dw.com/en/top-stories/s-9097","n":47}
+{"url":"https://www.france24.com/en/","ok":true,"ms":1394,"title":"France 24 - International breaking news, top stories and headlines","finalUrl":"https://www.france24.com/en/","n":48}
+{"url":"https://www.forbes.com/","ok":true,"ms":2449,"title":"Forbes","finalUrl":"https://www.forbes.com/","n":49}
+{"url":"https://www.politico.com/","ok":true,"ms":4474,"title":"Politics, Policy, Political News - POLITICO","finalUrl":"https://www.politico.com/","n":50}
+{"url":"https://www.theatlantic.com/","ok":true,"ms":986,"title":"World Edition - The Atlantic","finalUrl":"https://www.theatlantic.com/world/","n":51}
+{"url":"https://www.newyorker.com/","ok":true,"ms":4074,"title":"The New Yorker","finalUrl":"https://www.newyorker.com/","n":52}
+{"url":"https://time.com/","ok":true,"ms":1022,"title":"TIME | Current & Breaking News | National & World Updates","finalUrl":"https://time.com/","n":53}
+{"url":"https://www.usatoday.com/","ok":true,"ms":1423,"title":"Latest World & National News & Headlines - USATODAY.com","finalUrl":"https://eu.usatoday.com/","n":54}
+{"url":"https://www.cnn.com/","ok":true,"ms":9011,"title":"Breaking News, Latest News and Videos | CNN","finalUrl":"https://edition.cnn.com/","n":55}
+{"url":"https://www.cnbc.com/","ok":true,"ms":4572,"title":"International Business, World News & Global Stock Market Analysis","finalUrl":"https://www.cnbc.com/world/?region=world","n":56}
+{"url":"https://finance.yahoo.com/","ok":true,"ms":2292,"title":"Yahoo Finance - Stock Market Live, Quotes, Business & Finance News","finalUrl":"https://finance.yahoo.com/","n":57}
+{"url":"https://coinmarketcap.com/","ok":true,"ms":11903,"title":"Cryptocurrency Prices, Charts And Market Capitalizations | CoinMarketCap","finalUrl":"https://coinmarketcap.com/","n":58}
+{"url":"https://www.coindesk.com/","ok":true,"ms":7862,"title":"CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data","finalUrl":"https://www.coindesk.com/","n":59}
+{"url":"https://www.imdb.com/title/tt0133093/","ok":true,"ms":787,"title":"","finalUrl":"https://www.imdb.com/title/tt0133093/","n":60}
+{"url":"https://www.rottentomatoes.com/","ok":false,"ms":45166,"err":"timeout","n":61}
+{"url":"https://letterboxd.com/","ok":true,"ms":29720,"title":"Letterboxd • Social film discovery.","finalUrl":"https://letterboxd.com/","n":62}
+{"url":"https://genius.com/","ok":true,"ms":1475,"title":"Genius | Song Lyrics & Knowledge","finalUrl":"https://genius.com/","n":63}
+{"url":"https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M","ok":true,"ms":877,"title":"Spotify – Web Player","finalUrl":"https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M","n":64}
+{"url":"https://soundcloud.com/discover","ok":true,"ms":898,"title":"Discover the top streamed music and songs online on Soundcloud","finalUrl":"https://soundcloud.com/discover","n":65}
+{"url":"https://bandcamp.com/","ok":true,"ms":404,"title":"Client Challenge","finalUrl":"https://bandcamp.com/","n":66}
+{"url":"https://store.steampowered.com/","ok":true,"ms":2437,"title":"Welcome to Steam","finalUrl":"https://store.steampowered.com/","n":67}
+{"url":"https://www.epicgames.com/store/en-US/","ok":true,"ms":8461,"title":"Epic Games Store | Download & Play PC Games, Mods, DLC & More – Epic Games","finalUrl":"https://store.epicgames.com/?lang=en-US","n":68}
+{"url":"https://www.gog.com/","ok":true,"ms":8854,"title":"Bienvenido a GOG.com | Los mejores juegos para PC sin DRM","finalUrl":"https://www.gog.com/es/","n":69}
+{"url":"https://itch.io/","ok":true,"ms":2581,"title":"Download the latest indie games - itch.io","finalUrl":"https://itch.io/","n":70}
+{"url":"https://www.ebay.com/sch/i.html?_nkw=garden+tools","ok":true,"ms":487,"title":"Error Page | eBay","finalUrl":"https://www.ebay.com/sch/i.html?_nkw=garden+tools","n":71}
+{"url":"https://www.who.int/","ok":true,"ms":21534,"title":"World Health Organization (WHO)","finalUrl":"https://www.who.int/","n":72}
+{"url":"https://old.reddit.com/r/gardening/","ok":true,"ms":2445,"title":"Welcome to Reddit","finalUrl":"https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold.reddit.com%2Fr%2Fgardening%2F","n":73}
+{"url":"https://www.goodreads.com/","ok":true,"ms":1251,"title":"Goodreads | Meet your next favorite book","finalUrl":"https://www.goodreads.com/","n":74}
+{"url":"https://unsplash.com/","ok":true,"ms":1044,"title":"Beautiful Free Images & Pictures | Unsplash","finalUrl":"https://unsplash.com/","n":75}
+{"url":"https://www.pexels.com/","ok":true,"ms":2314,"title":"Free Stock Photos, Royalty Free Stock Images & Copyright Free Pictures · Pexels","finalUrl":"https://www.pexels.com/","n":76}
+{"url":"https://pixabay.com/","ok":true,"ms":673,"title":"6.4 million+ Stunning Free Images to Use Anywhere - Pixabay","finalUrl":"https://pixabay.com/","n":77}
+{"url":"https://caniuse.com/","ok":true,"ms":2418,"title":"Can I use... Support tables for HTML5, CSS3, etc","finalUrl":"https://caniuse.com/","n":78}
+{"url":"https://fonts.google.com/","ok":true,"ms":40651,"title":"Browse Fonts - Google Fonts","finalUrl":"https://fonts.google.com/","n":79}
+{"url":"https://codepen.io/","ok":true,"ms":2629,"title":"CodePen – Online Code Editor For Building & Deploying Websites","finalUrl":"https://codepen.io/","n":80}
+{"url":"https://codesandbox.io/","ok":true,"ms":578,"title":"CodeSandbox: Instant Cloud Development Environments","finalUrl":"https://codesandbox.io/","n":81}
+{"url":"https://vercel.com/","ok":true,"ms":1130,"title":"Agentic Infrastructure - Vercel","finalUrl":"https://vercel.com/","n":82}
+{"url":"https://www.netlify.com/","ok":true,"ms":2487,"title":"Where apps come to life | Netlify","finalUrl":"https://www.netlify.com/","n":83}
+{"url":"https://www.cloudflare.com/","ok":true,"ms":1567,"title":"Cloudflare: Build for the agent era","finalUrl":"https://www.cloudflare.com/","n":84}
+{"url":"https://fly.io/","ok":true,"ms":2652,"title":"Fly.io | Deploy apps and agents on hardware-isolated VMs","finalUrl":"https://fly.io/","n":85}
+{"url":"https://render.com/","ok":true,"ms":9801,"title":"Render | The cloud for builders","finalUrl":"https://render.com/","n":86}
+{"url":"https://supabase.com/","ok":true,"ms":3093,"title":"Supabase | The Postgres Development Platform","finalUrl":"https://supabase.com/","n":87}
+{"url":"https://planetscale.com/","ok":true,"ms":542,"title":"PlanetScale - the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres","finalUrl":"https://planetscale.com/","n":88}
+{"url":"https://neon.com/","ok":true,"ms":763,"title":"Neon — Postgres backends for apps and agents","finalUrl":"https://neon.com/","n":89}
+{"url":"https://www.mongodb.com/","ok":true,"ms":18673,"title":"MongoDB | The Intelligent Data Platform for the AI Era | MongoDB","finalUrl":"https://www.mongodb.com/","n":90}
+{"url":"https://redis.io/","ok":true,"ms":3613,"title":"Redis - Real-time data for agents & apps","finalUrl":"https://redis.io/","n":91}
+{"url":"https://www.elastic.co/","ok":true,"ms":9405,"title":"Elastic: The search database for AI | Search, AI agents, Observability, and Security | Elastic","finalUrl":"https://www.elastic.co/","n":92}
+{"url":"https://www.datadoghq.com/","ok":true,"ms":3975,"title":"Autonomous Observability & Security Platform | Datadog","finalUrl":"https://www.datadoghq.com/home/","n":93}
+{"url":"https://sentry.io/","ok":true,"ms":3626,"title":"Application Performance Monitoring & Error Tracking Software | Sentry","finalUrl":"https://sentry.io/welcome/","n":94}
+{"url":"https://posthog.com/","ok":true,"ms":6049,"title":"PostHog – Your product’s context layer","finalUrl":"https://posthog.com/","n":95}
+{"url":"https://ghost.org/","ok":true,"ms":728,"title":"Ghost: The best open source blog & newsletter platform","finalUrl":"https://ghost.org/","n":96}
+{"url":"https://medium.com/tag/artificial-intelligence","ok":true,"ms":597,"title":"Medium","finalUrl":"https://medium.com/tag/artificial-intelligence","n":97}
+{"url":"https://www.substack.com/","ok":true,"ms":2618,"title":"Substack","finalUrl":"https://substack.com/","n":98}
+{"url":"https://www.producthunt.com/","ok":true,"ms":730,"title":"Just a moment...","finalUrl":"https://www.producthunt.com/","n":99}
+{"url":"https://www.nasa.gov/","ok":true,"ms":1380,"title":"NASA","finalUrl":"https://www.nasa.gov/","n":100}

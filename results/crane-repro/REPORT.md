@@ -75,3 +75,40 @@ Files in this directory:
 - `run-results.jsonl` / `run-summary.json` — per-page outcome, batch run
 - `bench.log` — Crane stderr for the whole run (hydration errors, navigations)
 - `sample-1..7-*.txt` — native stacks of the daemon during the hangs
+
+## Concurrency-scaling finding (12-12)
+
+Re-ran the full 100-URL suite against the local build (Fix A, ReleaseSafe) at
+concurrency 10 and concurrency 1 (`results/crane-c10-full.jsonl`,
+`results/crane-c1-full.jsonl`).
+
+| | conc 10 | conc 1 |
+|---|---|---|
+| failures | 40 / 100 (23 timeouts + 17 hard-deadlines) | 4 / 100 |
+| median / page | 15.6 s | 1.48 s |
+
+At concurrency 1 crane's median page is **faster than camofox's own
+concurrency-10 numbers** (1.36 s vs 7.1 s on the both-ok subset). The earlier
+"crane is 2–6.5× slower" headline is therefore **not a per-page problem**: the
+daemon runs all tabs' event loops on one shared browser thread
+(`crane-browser` thread in `sample` output), so 10 concurrent heavy pages
+serialize (~8–10× effective slowdown) and later pages time out. Chromium pays
+for its process-per-site architecture and parallelizes; a single-threaded
+engine cannot, at any per-page speed.
+
+Evidence trail:
+- Progressive degradation over the run (first ~20 pages 2–6 s, then 31–34 s),
+  RSS growth to ~1.3 GB, daemon CPU pegged at ~100% (one core).
+- No single page wedges the daemon alone (all 72 slow/failed pages loaded
+  solo complete or keep JS alive).
+- Disabling rAF via injected script does not change CPU → rAF/`gBCR` forced
+  recalcs (visible in samples) are a slice, not the driver.
+- Remaining genuine per-page items: 4 solo load-stalls
+  (mapbox, nbcnews, apnews, rottentomatoes) and 3 pages >1.5× slower solo
+  (letterboxd 2.3×, nytimes 2.1×, techcrunch 1.9×) — upstream-issue material,
+  not benchmark-wide.
+
+Consequence: benchmark comparisons should either run both engines at
+concurrency 1 (per-page latency), or treat concurrency scaling as its own
+(metric: pages/min at conc 10). The engine-level fix is per-page threading —
+an architecture project, not a PR.
